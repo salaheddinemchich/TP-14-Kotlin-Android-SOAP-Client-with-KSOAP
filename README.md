@@ -13,6 +13,10 @@ Ce projet démontre l'intégration du protocole SOAP (via `ksoap2`) dans l'écos
 * **Communication SOAP :** Gestion des requêtes et réponses XML brutes.
 * **Interface Réactive :** Utilisation de `RecyclerView` et `Coroutines` pour la fluidité.
 
+![unnamed1](https://github.com/user-attachments/assets/1ca47512-815a-4c03-9435-2937aac6ab7d)
+![unnamed](https://github.com/user-attachments/assets/a1fe6552-80a5-441e-b2a8-5a9f29a53411)
+
+
 ## 🛠️ Stack Technique
 
 * **Langage :** Kotlin
